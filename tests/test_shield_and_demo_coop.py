@@ -43,7 +43,8 @@ from pathlib import Path
 from typing import Any
 
 import httpx
-import mlx.core as mx
+import pytest
+mx = pytest.importorskip('mlx.core')
 import mlx.nn as nn
 import mlx_lm
 import numpy as np

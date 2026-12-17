@@ -26,7 +26,8 @@ import math
 from pathlib import Path
 from typing import Any
 
-import mlx.core as mx
+import pytest
+mx = pytest.importorskip('mlx.core')
 import mlx_lm
 import pytest
 from typer.testing import CliRunner
