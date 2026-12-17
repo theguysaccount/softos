@@ -2,6 +2,8 @@
 
 **Own your mind. Not a rented mainframe.**
 
+[![Listed on MCPMails Open Directory](https://mcpmails.com/directory/badge/softos.svg)](https://mcpmails.com/directory/softos) [![Validate Manifests & Tests](https://github.com/theguysaccount/softos/actions/workflows/validate.yml/badge.svg)](https://github.com/theguysaccount/softos/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 An open-source personal AI operating system (powered by the **Morel** runtime; CLI `softos` / `morel`) that runs on the Macs and PCs you already own — with versioned factual memory and SHA-256 deletion lineage, overnight Apple Silicon MLX KL + ORPO LoRA consolidation, a fail-closed Ring 2 Privacy Shield proxy, AES-256-GCM P2P Flashdrive sync between your laptops, and a native 12-tool stdio MCP server for Claude Code, Cursor, Codex, and Antigravity.
 
 - **Website & Cinema Launch Film:** [softos.org](https://softos.org)
