@@ -1,0 +1,16 @@
+{
+  "name": "softos",
+  "version": "0.1.0",
+  "description": "Local-first personal AI OS with 12-tool stdio MCP server: versioned fact lineage, Ring 2 privacy redaction, LAN silicon discovery, and AES-256-GCM P2P agent thread sync.",
+  "author": {
+    "name": "SoftOS Contributors",
+    "url": "https://softos.org"
+  },
+  "homepage": "https://softos.org",
+  "repository": "https://github.com/theguysaccount/softos",
+  "privacyPolicyUrl": "https://softos.org/architecture",
+  "license": "MIT",
+  "keywords": ["mcp", "local-ai", "memory", "privacy", "p2p", "mlx", "lora"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

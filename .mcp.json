@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "softos": {
+      "command": "softos",
+      "args": ["mcp", "serve"]
+    }
+  }
+}

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-void: #050505;
+    --bg-surface: #0B0C10;
+    --bg-panel: #101218;
+    --border-hairline: #27272A;
+    --accent-cyan: #45F3FF;
+    --accent-gold: #FFC857;
+    --accent-crimson: #FF5E5B;
+    --accent-emerald: #34D399;
+  }
+
+  * {
+    border-color: #27272A;
+  }
+
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #050505;
+    color: #F4F4F5;
+    margin: 0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-grid-hairline {
+  background-image:
+    linear-gradient(to right, rgba(39, 39, 42, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(39, 39, 42, 0.35) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@keyframes map-hit-pulse {
+  0% {
+    opacity: 0.9;
+    stroke-width: 1.8;
+  }
+  50% {
+    opacity: 0.3;
+    stroke-width: 3.4;
+  }
+  100% {
+    opacity: 0.9;
+    stroke-width: 1.8;
+  }
+}
+
+.map-pulse-ring {
+  animation: map-hit-pulse 1.8s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F3F46;
+}

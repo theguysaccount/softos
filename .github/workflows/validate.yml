@@ -1,0 +1,61 @@
+name: Validate Manifests & Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON manifests and SKILL.md frontmatter
+        run: |
+          python3 - << 'EOF'
+          import json, pathlib, re
+
+          json_files = [
+            "server.json",
+            "glama.json",
+            ".mcp.json",
+            "mcp.json",
+            "plugin.json",
+            ".claude-plugin/plugin.json",
+            ".claude-plugin/marketplace.json",
+            ".cursor-plugin/plugin.json",
+            ".cursor-plugin/marketplace.json",
+            ".codex-plugin/plugin.json",
+          ]
+          for f in json_files:
+            p = pathlib.Path(f)
+            assert p.exists(), f"Missing manifest: {f}"
+            data = json.loads(p.read_text(encoding="utf-8"))
+            assert isinstance(data, dict), f"Invalid JSON object in {f}"
+
+          srv = json.loads(pathlib.Path("server.json").read_text(encoding="utf-8"))
+          assert len(srv["title"]) <= 100
+          assert len(srv["description"]) <= 100
+
+          cursor_p = json.loads(pathlib.Path(".cursor-plugin/plugin.json").read_text(encoding="utf-8"))
+          assert pathlib.Path(cursor_p["logo"]).exists(), "Cursor plugin logo missing"
+          assert set(cursor_p["author"].keys()) == {"name", "email"}
+
+          skill_md = pathlib.Path("skills/softos/SKILL.md").read_text(encoding="utf-8")
+          m = re.match(r"^---\n(.*?)\n---", skill_md, re.S)
+          assert m, "SKILL.md missing YAML frontmatter"
+          assert "name: softos" in m.group(1)
+          print("All 10 JSON manifests + skills/softos/SKILL.md validated cleanly.")
+          EOF
+
+      - name: Install package & run cross-platform test suite
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install -e ".[dev]"
+          pytest -v tests/

@@ -1,0 +1,10 @@
+{
+  "name": "Morel Personal AI",
+  "short_name": "Morel",
+  "description": "Always-on local personal AI appliance with nightly on-device LoRA dreaming.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": []
+}

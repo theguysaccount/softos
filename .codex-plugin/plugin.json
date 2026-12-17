@@ -1,0 +1,7 @@
+{
+  "name": "softos",
+  "version": "0.1.0",
+  "description": "Local-first personal AI OS with 12-tool stdio MCP server for versioned fact memory, Ring 2 privacy redaction, LAN silicon pooling, and AES-256-GCM P2P Flashdrive sync.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

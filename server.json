@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theguysaccount/softos",
+  "title": "SoftOS — Local Personal AI OS & MCP Server",
+  "description": "Local-first AI OS with versioned memory, P2P encrypted sync, privacy shield & nightly MLX LoRA.",
+  "version": "0.1.0",
+  "websiteUrl": "https://softos.org",
+  "repository": {
+    "url": "https://github.com/theguysaccount/softos",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://softos.org/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "morel-ai",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

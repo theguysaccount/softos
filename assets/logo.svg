@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#000000"/>
+  <rect x="2" y="2" width="60" height="60" stroke="#27272A" stroke-width="2"/>
+  <!-- Mycelium neural node mesh glyph -->
+  <line x1="16" y1="32" x2="32" y2="16" stroke="#45F3FF" stroke-width="2" stroke-opacity="0.7"/>
+  <line x1="16" y1="32" x2="32" y2="48" stroke="#45F3FF" stroke-width="2" stroke-opacity="0.7"/>
+  <line x1="32" y1="16" x2="48" y2="32" stroke="#FFC857" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="32" y1="48" x2="48" y2="32" stroke="#FFC857" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="16" y1="32" x2="48" y2="32" stroke="#45F3FF" stroke-width="1.5" stroke-dasharray="3 3" stroke-opacity="0.5"/>
+  <rect x="12" y="28" width="8" height="8" fill="#45F3FF"/>
+  <rect x="28" y="12" width="8" height="8" fill="#0B0C10" stroke="#45F3FF" stroke-width="2"/>
+  <rect x="28" y="44" width="8" height="8" fill="#0B0C10" stroke="#FFC857" stroke-width="2"/>
+  <rect x="44" y="28" width="8" height="8" fill="#FFC857"/>
+</svg>
