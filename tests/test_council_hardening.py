@@ -359,7 +359,7 @@ def test_ring3_ed25519_peer_auth_byzantine_median_immutable_round_and_credit_ded
     tmp_path: Path,
 ) -> None:
     """Prove Ring 3 Ed25519 peer identity, Byzantine median defense, immutable rounds, and replay-safe credits."""
-    import mlx.core as mx
+    mx = pytest.importorskip("mlx.core")
     from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
     from fastapi import HTTPException
 
