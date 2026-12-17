@@ -5,7 +5,5 @@
   "description": "Local-first personal AI OS with 12-tool stdio MCP server for versioned fact memory, Ring 2 privacy redaction, LAN silicon pooling, and AES-256-GCM P2P Flashdrive sync.",
   "homepage": "https://softos.org",
   "repository": "https://github.com/theguysaccount/softos",
-  "license": "MIT",
-  "skills": "./skills/",
-  "mcpServers": "./mcp.json"
+  "license": "MIT"
 }
